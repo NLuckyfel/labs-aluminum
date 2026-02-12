@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-primary: #f2d00d;
+  --color-background-light: #f8f8f5;
+  --color-background-dark: #221f10;
+}
+
+@layer base {
+  body {
+    @apply font-display antialiased text-slate-800 dark:text-white bg-background-light dark:bg-background-dark selection:bg-primary selection:text-background-dark;
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #f2d00d 0%, #fff6a8 50%, #f2d00d 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(to bottom, rgba(34, 31, 16, 0.4) 0%, rgba(34, 31, 16, 0.9) 100%);
+  }
+}
