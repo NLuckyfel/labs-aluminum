@@ -1,6 +1,10 @@
 import { useState } from 'react';
 
-const Navbar = () => {
+interface NavbarProps {
+  onNavigateToOverview?: () => void;
+}
+
+const Navbar = ({ onNavigateToOverview }: NavbarProps) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -30,6 +34,12 @@ const Navbar = () => {
                   {item}
                 </a>
               ))}
+              <button
+                onClick={onNavigateToOverview}
+                className="text-white hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium cursor-pointer"
+              >
+                Labs Work Overview
+              </button>
             </div>
           </div>
 
@@ -71,6 +81,15 @@ const Navbar = () => {
                 {item}
               </a>
             ))}
+            <button
+                onClick={() => {
+                  setIsOpen(false);
+                  onNavigateToOverview?.();
+                }}
+                className="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium w-full text-left cursor-pointer"
+              >
+                Labs Work Overview
+            </button>
             <a
               href="#"
               className="bg-primary text-background-dark block px-3 py-2 rounded-md text-base font-bold uppercase tracking-wide mt-4 text-center"
