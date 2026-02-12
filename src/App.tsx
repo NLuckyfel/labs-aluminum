@@ -1,8 +1,9 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import Services from './components/Services';
-import FeaturedProjects from './components/FeaturedProjects';
 import About from './components/About';
+import Process from './components/Process';
+import FeaturedProjects from './components/FeaturedProjects';
+import Services from './components/Services';
 import CallToAction from './components/CallToAction';
 import Footer from './components/Footer';
 
@@ -12,9 +13,10 @@ function App() {
       <Navbar />
       <main>
         <Hero />
-        <Services />
-        <FeaturedProjects />
         <About />
+        <Process />
+        <FeaturedProjects />
+        <Services />
         <CallToAction />
       </main>
       <Footer />

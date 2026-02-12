@@ -3,51 +3,45 @@ import { useState } from 'react';
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
+  const links = ['Services', 'Portfolio', 'Process', 'About'];
+
   return (
-    <nav className="fixed top-0 w-full z-50 transition-all duration-300 backdrop-blur-md bg-background-dark/80 border-b border-primary/20">
+    <header className="fixed w-full z-50 bg-black/95 backdrop-blur-md border-b border-primary/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
-          {/* Logo */}
-          <div className="flex-shrink-0 flex items-center gap-2 group cursor-pointer">
-            <div className="w-10 h-10 bg-primary flex items-center justify-center rounded group-hover:bg-white transition-colors duration-300">
-              <span className="material-icons-round text-background-dark text-2xl">construction</span>
-            </div>
-            <div className="flex flex-col">
-              <span className="font-bold text-xl text-white tracking-wide uppercase leading-none">Labs</span>
-              <span className="text-xs text-primary font-medium tracking-widest uppercase leading-none">Metal Works</span>
-            </div>
+        <div className="flex justify-between items-center h-20">
+          <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+            <span className="material-icons-round text-primary text-3xl">precision_manufacturing</span>
+            <span className="font-bold text-2xl tracking-tight text-white">
+              LABS<span className="text-primary">.</span>WORKS
+            </span>
           </div>
 
-          {/* Desktop Menu */}
-          <div className="hidden md:block">
-            <div className="ml-10 flex items-baseline space-x-8">
-              {['Services', 'Projects', 'About', 'Contact'].map((item) => (
-                <a
-                  key={item}
-                  href={`#${item.toLowerCase()}`}
-                  className="text-white hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium"
-                >
-                  {item}
-                </a>
-              ))}
-            </div>
-          </div>
+          <nav className="hidden md:flex space-x-8">
+            {links.map((item) => (
+              <a
+                key={item}
+                href={`#${item.toLowerCase()}`}
+                className="text-gray-300 hover:text-primary transition-colors text-sm uppercase tracking-wider font-medium"
+              >
+                {item}
+              </a>
+            ))}
+          </nav>
 
-          {/* CTA Button */}
-          <div className="hidden md:block">
+          <div className="hidden md:flex items-center">
             <a
-              href="#"
-              className="bg-primary text-background-dark px-6 py-2.5 rounded hover:bg-white hover:text-background-dark transition-all duration-300 font-bold text-sm uppercase tracking-wide"
+              href="#contact"
+              className="bg-primary hover:bg-yellow-400 text-black px-6 py-2.5 rounded font-bold text-sm uppercase tracking-wide transition-all transform hover:scale-105 shadow-[0_0_15px_rgba(242,208,13,0.3)]"
             >
-              Request Quote
+              Get a Quote
             </a>
           </div>
 
           {/* Mobile menu button */}
-          <div className="-mr-2 flex md:hidden">
+          <div className="flex md:hidden">
             <button
               type="button"
-              className="inline-flex items-center justify-center p-2 rounded-md text-primary hover:text-white hover:bg-white/10 focus:outline-none"
+              className="inline-flex items-center justify-center p-2 rounded-md text-gray-300 hover:text-primary hover:bg-white/10 focus:outline-none"
               onClick={() => setIsOpen(!isOpen)}
             >
               <span className="sr-only">Open main menu</span>
@@ -61,27 +55,27 @@ const Navbar = () => {
       {isOpen && (
         <div className="md:hidden bg-background-dark border-b border-primary/20">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-            {['Services', 'Projects', 'About', 'Contact'].map((item) => (
+            {links.map((item) => (
               <a
                 key={item}
                 href={`#${item.toLowerCase()}`}
-                className="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium"
+                className="text-gray-300 hover:text-primary block px-3 py-2 rounded-md text-base font-medium uppercase tracking-wider"
                 onClick={() => setIsOpen(false)}
               >
                 {item}
               </a>
             ))}
             <a
-              href="#"
-              className="bg-primary text-background-dark block px-3 py-2 rounded-md text-base font-bold uppercase tracking-wide mt-4 text-center"
+              href="#contact"
+              className="bg-primary text-black block px-3 py-2 rounded-md text-base font-bold uppercase tracking-wide mt-4 text-center shadow-[0_0_15px_rgba(242,208,13,0.3)]"
               onClick={() => setIsOpen(false)}
             >
-              Request Quote
+              Get a Quote
             </a>
           </div>
         </div>
       )}
-    </nav>
+    </header>
   );
 };
 
