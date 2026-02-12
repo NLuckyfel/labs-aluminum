@@ -1,46 +1,46 @@
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+    <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-screen flex items-center">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          alt="Welder working with sparks flying in dark workshop"
-          className="w-full h-full object-cover"
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4D-_CdnjrckS6IuBoFIeIjbe4o68Q0CRs6cPK3poglkWlpGqNPjHzyL22JmRyi2aM6MdG4rPc8ZTmknk5HRb-sNNj_VmEI-7IcdWYYPRVASeiVNuapLt8xdQ1PbvbqMpCUKDwsZGUc8QbEVsJyqq1g2odDGLPpsm2GIRFg4X5FiNHx5OFFKO4vao8DKQjq1dGRdBivJrg-fUkHJZ3-9hIAnLDzfrqczd_nf9KNi1wtLCUBNDnP6N-IJfDlQLKFcxbeVJhsGa3USY"
+          alt="Industrial welding sparks flying in dark factory"
+          className="w-full h-full object-cover opacity-40"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSBfH-3RJpCP2Psbsu3UjqGn21rMjHKoJW1JSwZyGS5ePAEVWPPzBtN1KhzzjZArOw7K1-Aot_-vSGRoZ8hPiWlMwMDd06iujQZgRa6TAz9sKph5xpCpNPMNeOz4KVy3zFv0Mr4fij3-8WdF9-TY5zVNtGX_M7mn1S6erKAbGCjifUYrLgn2Iy4RgtZe9RFBYVrU7yl2o1eTtcK5uh3hHGIZDlDEElUvPWlTaNaa79wiLi6yj-sZfNnW314V0A9eax8v5d-zvxW40"
         />
-        <div className="hero-overlay absolute inset-0"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-background-dark via-background-dark/90 to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center md:text-left">
-        <div className="max-w-4xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-primary/10 backdrop-blur-sm mb-6">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div className="max-w-3xl">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest mb-6">
             <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-            <span className="text-primary text-xs font-bold uppercase tracking-widest">Architectural Metal Specialists</span>
+            Architectural Metal Fabrication
           </div>
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-tight mb-8">
-            Precision in <br />
-            <span className="text-primary">Every Detail</span>
+          <h1 className="text-5xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+            PRECISION <br />
+            <span className="text-stroke-primary">ENGINEERING.</span>
           </h1>
-          <p className="text-xl text-gray-300 mb-10 max-w-2xl font-light leading-relaxed">
-            We forge vision into reality. Labs Aluminum and Metal Works delivers high-end industrial and architectural metal solutions for those who demand excellence.
+          <p className="text-xl text-gray-400 mb-10 max-w-xl leading-relaxed">
+            We combine advanced industrial technology with artisanal craftsmanship to deliver high-end aluminum and metal structures for architectural projects.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-            <a href="#" className="group relative px-8 py-4 bg-primary text-background-dark font-bold rounded overflow-hidden">
-              <span className="relative z-10 group-hover:text-white transition-colors duration-300">Explore Services</span>
-              <div className="absolute inset-0 bg-background-dark transform scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300 ease-out"></div>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <a href="#contact" className="bg-primary hover:bg-yellow-400 text-black px-8 py-4 rounded font-bold uppercase tracking-wide transition-all flex items-center justify-center gap-2 group">
+              Start Your Project
+              <span className="material-icons-round text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
             </a>
-            <a href="#" className="px-8 py-4 border border-white/20 text-white font-medium rounded hover:bg-white/10 hover:border-white transition-all duration-300 backdrop-blur-sm flex items-center gap-2 justify-center">
-              <span>View Gallery</span>
-              <span className="material-icons-round text-sm">arrow_forward</span>
+            <a href="#portfolio" className="border border-gray-600 hover:border-white hover:text-white text-gray-300 px-8 py-4 rounded font-medium uppercase tracking-wide transition-all flex items-center justify-center">
+              View Portfolio
             </a>
           </div>
         </div>
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce opacity-50">
-        <span className="text-xs text-white uppercase tracking-widest mb-2">Scroll</span>
-        <span className="material-icons-round text-primary">keyboard_arrow_down</span>
+      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
+        <span className="text-[10px] uppercase tracking-[0.2em] text-gray-400">Scroll</span>
+        <div className="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent"></div>
       </div>
     </section>
   );

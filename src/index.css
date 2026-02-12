@@ -6,6 +6,7 @@
   --color-primary: #f2d00d;
   --color-background-light: #f8f8f5;
   --color-background-dark: #221f10;
+  --color-surface-dark: #2c2815;
 }
 
 @layer base {
@@ -23,7 +24,8 @@
     color: transparent;
   }
 
-  .hero-overlay {
-    background: linear-gradient(to bottom, rgba(34, 31, 16, 0.4) 0%, rgba(34, 31, 16, 0.9) 100%);
+  .text-stroke-primary {
+    -webkit-text-stroke: 1px #f2d00d;
+    color: transparent;
   }
 }
